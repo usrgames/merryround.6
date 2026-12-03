@@ -1,6 +1,6 @@
 # merryround
 
-The releases of merryround, small games and a daily round for the terminal from [usr.games](https://usr.games). Four small games in one program. The round is three of them, a minute each, the same for everyone each day, with one score to share.
+The releases of merryround, small games and a daily round for the terminal from [usr.games](https://usr.games). Its page is [usr.games/merryround](https://usr.games/merryround), where it also plays in the browser. Four small games in one program. The round is three of them, a minute each, the same for everyone each day, with one score to share.
 
 This repository holds what a player downloads, and none of the game's source.
 
